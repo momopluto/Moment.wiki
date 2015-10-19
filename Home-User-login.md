@@ -1,9 +1,3 @@
-认证
-***
-
-
----
-
 # 注册用户登录
 ## URL
 [http://127.0.0.1/Moment/index.php/Home/User/login.html](http://127.0.0.1/Moment/index.php/Home/User/login.html)
