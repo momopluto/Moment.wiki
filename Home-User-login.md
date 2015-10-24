@@ -1,6 +1,6 @@
 # 注册用户登录
 ## URL
-[http://127.0.0.1/Moment/index.php/Home/User/login.html](http://127.0.0.1/Moment/index.php/Home/User/login.html)
+[http://127.0.0.1/Moment/usr/signin.html](http://127.0.0.1/Moment/usr/signin.html)
 ## HTTP请求方式
 POST
 ## 是否登录
