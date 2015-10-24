@@ -4,7 +4,7 @@
 [http://127.0.0.1/Moment/cnt/cclthumb][1]
 
 ## HTTP请求方式
-POST
+POST [AJAX]
 
 ## 是否登录
 是
