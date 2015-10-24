@@ -1,4 +1,4 @@
-# 注册用户登录
+# 用户登录
 ## URL
 [http://127.0.0.1/Moment/usr/signin.html](http://127.0.0.1/Moment/usr/signin.html)
 ## HTTP请求方式
