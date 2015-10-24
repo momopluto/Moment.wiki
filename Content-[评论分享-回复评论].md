@@ -22,7 +22,7 @@ POST
 ## 请求结果
 ### 成功
 
-    {"errcode":"0","errmsg":"ok","cid":"2334"}
+    {"errcode":"0","errmsg":"ok","cid":"9998"}
     # cid为该评论的id
 
 ### 失败
