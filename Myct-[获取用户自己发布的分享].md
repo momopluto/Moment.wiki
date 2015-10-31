@@ -1,7 +1,7 @@
 # 获取用户自己发布的分享
 
 ## URL
-[http://127.0.0.1/Moment/myct/sshare.html][1]
+[http://127.0.0.1/Moment/myct/share.html][1]
 
 ## HTTP请求方式
 GET
@@ -19,4 +19,4 @@ GET
 分页显示结果
 
 
-  [1]: http://127.0.0.1/Moment/myct/sshare.html
+  [1]: http://127.0.0.1/Moment/myct/share.html
