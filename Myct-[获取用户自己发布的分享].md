@@ -23,7 +23,8 @@ GET / [AJAX] GET
         "cTime": "2015-10-23 17:41:59", // 分享发布时间
         "ispublic": "1", // 是否公开，1公开，0私密
         "cmt_count": "0", // 评论总数
-        "tb_count": "0" // 点赞总数
+        "tb_count": "0", // 点赞总数
+        "collected": "0" // 是否已收藏，1已收藏，0未收藏
     }, {
         "s_id": "1763574",
         "user_id": "541",
@@ -32,7 +33,8 @@ GET / [AJAX] GET
         "ctime": "2015-10-23 17:41:59",
         "ispublic": "1",
         "cmt_count": "0",
-        "tb_count": "0"
+        "tb_count": "0", // 点赞总数
+        "collected": "1" // 是否已收藏，1已收藏，0未收藏
     }]
     
 
@@ -78,7 +80,8 @@ GET / [AJAX] GET
         "ctime": "2015-10-23 17:41:59",
         "ispublic": "1",
         "cmt_count": "0",
-        "tb_count": "0"
+        "tb_count": "0",
+        "collected": "0"
     }, {
         "s_id": "3193574",
         "user_id": "541",
@@ -87,7 +90,8 @@ GET / [AJAX] GET
         "ctime": "2015-10-23 17:41:59",
         "ispublic": "1",
         "cmt_count": "0",
-        "tb_count": "0"
+        "tb_count": "0",
+        "collected": "1"
     }]
 
 ## 其它说明
