@@ -18,6 +18,7 @@ GET / [AJAX] GET
     [{
         "s_id": "4170008", // 分享内容的id
         "user_id": "50000", // 分享者用户id
+        "imgPath": "334146de1b9346272cb013adf1a35aea", // 图片存放文件夹名
         "text": "testuser_1\u518d\u6765\u4e00\u6761", // 分享的文字内容
         "imgs": "", // 分享包含的图片名 
         "cTime": "2015-11-05 16:07:39", // 分享发布时间
@@ -28,6 +29,7 @@ GET / [AJAX] GET
     }, {
         "s_id": "4170007",
         "user_id": "50000",
+        "imgPath": "334146de1b9346272cb013adf1a35aea",
         "text": "testuser_1\uff0c5\u65e5\u7b2c1\u6761",
         "imgs": "917fc0656152f157b9caf54b981008a6.JPG,2791ff57949ef7ad82774f732c231641.JPG,209e15bf4bd7f566ecc044eb3bdbc9d6.JPG,2ea52aaba728aa74ccbd396ea02c28a9.JPG,dfdbf961524e2606c7b3a2468e1c28b6.JPG,43163cbfe2c1fae28c47b21859f658dc.JPG",
         "cTime": "2015-11-05 16:06:56",
@@ -129,6 +131,7 @@ GET / [AJAX] GET
     [{
         "s_id": "4170008", // 分享内容的id
         "user_id": "50000", // 分享者用户id
+        "imgPath": "334146de1b9346272cb013adf1a35aea", // 图片存放文件夹名
         "text": "testuser_1\u518d\u6765\u4e00\u6761", // 分享的文字内容
         "imgs": "", // 分享包含的图片名 
         "cTime": "2015-11-05 16:07:39", // 分享发布时间
@@ -139,6 +142,7 @@ GET / [AJAX] GET
     }, {
         "s_id": "4170007",
         "user_id": "50000",
+        "imgPath": "334146de1b9346272cb013adf1a35aea",
         "text": "testuser_1\uff0c5\u65e5\u7b2c1\u6761",
         "imgs": "917fc0656152f157b9caf54b981008a6.JPG,2791ff57949ef7ad82774f732c231641.JPG,209e15bf4bd7f566ecc044eb3bdbc9d6.JPG",
         "cTime": "2015-11-05 16:06:56",
