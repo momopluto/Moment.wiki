@@ -15,6 +15,7 @@ GET / [AJAX] GET
  1. 分享内容数据(当前页1，JSON格式)
 
     $list =
+    
     [{
         "s_id": "4170008", // 分享内容的id
         "user_id": "50000", // 分享者用户id
@@ -48,6 +49,7 @@ GET / [AJAX] GET
  3. 用户统计信息
 
     $count = 
+    
     Array
     (
         [focus] => 1 // 关注人数
@@ -62,6 +64,7 @@ GET / [AJAX] GET
  5. 点赞榜
 
     $thumblist = 
+    
     Array
     (
         [all] => Array // 全部点赞榜
@@ -127,7 +130,6 @@ GET / [AJAX] GET
 [http://127.0.0.1/Moment/Index/index/p/1.html][3]
  1. 分享内容数据(目标页1，JSON格式)
 
-    $list =
     [{
         "s_id": "4170008", // 分享内容的id
         "user_id": "50000", // 分享者用户id
@@ -164,4 +166,3 @@ GET / [AJAX] GET
   [1]: http://127.0.0.1/Moment/Index/index.html
   [2]: http://127.0.0.1/Moment/Index/index/p/1.html
   [3]: http://127.0.0.1/Moment/Index/index/p/1.html
-
