@@ -14,6 +14,7 @@ GET / [AJAX] GET
 [http://127.0.0.1/Moment/myct/focus/p/1.html][2]
  1. 分享内容数据(当前页1，JSON格式)
 
+    $list = 
     [{
         "focustime": "2015-10-30 03:07:58", // 关注时间
         "user_id": "541", // 被关注者的id
@@ -78,4 +79,3 @@ GET / [AJAX] GET
   [1]: http://127.0.0.1/Moment/myct/focus.html
   [2]: http://127.0.0.1/Moment/myct/focus/p/1.html
   [3]: http://127.0.0.1/Moment/myct/focus/p/1.html
-
