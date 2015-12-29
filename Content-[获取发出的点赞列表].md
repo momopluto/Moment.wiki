@@ -68,7 +68,7 @@ GET / [AJAX] GET
         "imgs": "cxkitzkxumsur.png,",
         "cTime": "2015-10-23 17:41:59",
         "ispublic": "1",
-        "cmt_count": "0",thumb_receive
+        "cmt_count": "0",
         "tb_count": "0", // 点赞总数
         "collected": "1" // 是否已收藏，1已收藏，0未收藏
     }]
