@@ -18,6 +18,7 @@ GET / [AJAX] GET
     [{
         "s_id": "1178574", // 分享内容的id
         "user_id": "541", // 分享拥有者的id
+        "username": "user_541", // 分享拥有者账户名
         "text": "sozfhgqedj hwz", // 分享的文字内容
         "imgs": "cxkitzkxumsur.png", // 分享包含的图片名
         "cTime": "2015-10-23 17:41:59", // 分享发布时间
@@ -28,6 +29,7 @@ GET / [AJAX] GET
     }, {
         "s_id": "1763574",
         "user_id": "541",
+        "username": "user_541", // 分享拥有者账户名
         "text": "sozfhgqedj hwz",
         "imgs": "cxkitzkxumsur.png,",
         "cTime": "2015-10-23 17:41:59",
@@ -75,6 +77,7 @@ GET / [AJAX] GET
     [{
         "s_id": "3128574",
         "user_id": "541",
+        "username": "user_541", // 分享拥有者账户名
         "text": "sozfhgqedj hwz",
         "imgs": "cxkitzkxumsur.png,",
         "cTime": "2015-10-23 17:41:59",
